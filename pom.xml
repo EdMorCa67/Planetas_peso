@@ -4,10 +4,10 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>edu.teamrocket</groupId>
-  <artifactId>golf</artifactId>
+  <artifactId>peso_sistema_solar</artifactId>
   <version>1.0-SNAPSHOT</version>
 
-  <name>golf</name>
+  <name>peso_sistema_solar</name>
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
 
@@ -66,17 +66,6 @@
         <plugin>
           <artifactId>maven-jar-plugin</artifactId>
           <version>3.4.2</version>
-          <configuration>
-            <archive>
-              <manifest>
-                <addClasspath>true</addClasspath>
-                <mainClass>edu.teamrocket.App</mainClass>
-              </manifest>
-              <manifestEntries>
-                <url>${project.url}</url>
-              </manifestEntries>
-            </archive>
-          </configuration>
         </plugin>
         <plugin>
           <artifactId>maven-install-plugin</artifactId>

@@ -22,5 +22,7 @@ class Hole{
     String ToString() {
         return "hole" + this.number + "(par " + this.par + " ) ";
     }
+
+    
  
 }
